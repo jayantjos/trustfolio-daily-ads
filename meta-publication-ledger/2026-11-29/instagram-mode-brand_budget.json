@@ -1,8 +1,12 @@
 {
+  "brand": "Samsung",
+  "budget_inr": 10000,
   "campaign_id": "tfauto-0c130c21d4c3fcd834",
+  "category": "smart-phones",
   "container_id": "17923553559530469",
+  "meta_media_id": "17990344671083343",
   "mode": "brand_budget",
   "network": "instagram",
-  "recorded_at": "2026-11-29T17:40:17.763931+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-11-29T17:40:24.119075+05:30",
+  "status": "api_accepted_published"
 }
