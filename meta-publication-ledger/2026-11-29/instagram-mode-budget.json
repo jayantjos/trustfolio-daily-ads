@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 13290,
   "campaign_id": "tfauto-7fc5fcf7e8c08a3a56",
+  "category": "drones",
   "container_id": "17923546800530469",
+  "meta_media_id": "18166446814507397",
   "mode": "budget",
   "network": "instagram",
-  "recorded_at": "2026-11-29T16:45:58.926735+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-11-29T16:46:06.499477+05:30",
+  "status": "api_accepted_published"
 }
