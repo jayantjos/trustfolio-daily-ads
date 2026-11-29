@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 16748,
   "campaign_id": "tfauto-23dd69d56ec11213f2",
+  "category": "microwave-oven",
   "container_id": "17923566201530469",
+  "meta_media_id": "18114559187613900",
   "mode": "comparison",
   "network": "instagram",
-  "recorded_at": "2026-11-29T19:30:24.652050+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-11-29T19:30:29.040784+05:30",
+  "status": "api_accepted_published"
 }
