@@ -1,8 +1,11 @@
 {
+  "brand": "Samsung",
+  "budget_inr": 10000,
   "campaign_id": "tfauto-0c130c21d4c3fcd834",
+  "category": "smart-phones",
+  "meta_photo_or_post_id": "122217633926911225",
   "mode": "brand_budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-0c130c21d4c3fcd834.jpg",
-  "reserved_at": "2026-11-29T17:40:25.309742+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-11-29T17:40:34.154426+05:30",
+  "status": "api_accepted_published"
 }
