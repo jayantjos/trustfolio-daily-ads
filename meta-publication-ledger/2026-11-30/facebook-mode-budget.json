@@ -1,8 +1,11 @@
 {
+  "brand": "",
+  "budget_inr": 6491,
   "campaign_id": "tfauto-420e41cc2ee7cab5d9",
+  "category": "speakers",
+  "meta_photo_or_post_id": "122217781550911225",
   "mode": "budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-420e41cc2ee7cab5d9.jpg",
-  "reserved_at": "2026-11-30T18:12:59.262333+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-11-30T18:13:07.478564+05:30",
+  "status": "api_accepted_published"
 }
