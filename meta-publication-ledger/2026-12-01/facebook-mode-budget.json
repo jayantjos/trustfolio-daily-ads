@@ -1,8 +1,11 @@
 {
+  "brand": "",
+  "budget_inr": 2224,
   "campaign_id": "tfauto-7f8269a29cecee7193",
+  "category": "induction-cooktop",
+  "meta_photo_or_post_id": "122217875192911225",
   "mode": "budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-7f8269a29cecee7193.jpg",
-  "reserved_at": "2026-12-01T09:37:54.621780+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-01T09:38:01.627270+05:30",
+  "status": "api_accepted_published"
 }
