@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 2224,
   "campaign_id": "tfauto-7f8269a29cecee7193",
+  "category": "induction-cooktop",
   "container_id": "17923796643530469",
+  "meta_media_id": "18150444877570216",
   "mode": "budget",
   "network": "instagram",
-  "recorded_at": "2026-12-01T09:37:47.941502+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-01T09:37:53.284374+05:30",
+  "status": "api_accepted_published"
 }
