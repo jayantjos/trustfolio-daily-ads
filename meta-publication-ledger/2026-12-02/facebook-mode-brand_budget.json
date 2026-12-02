@@ -1,8 +1,11 @@
 {
+  "brand": "Philips",
+  "budget_inr": 4037,
   "campaign_id": "tfauto-35abf603f1afe1996d",
+  "category": "mixer-grinder",
+  "meta_photo_or_post_id": "122218048844911225",
   "mode": "brand_budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-35abf603f1afe1996d.jpg",
-  "reserved_at": "2026-12-02T13:40:03.445909+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-02T13:40:09.865981+05:30",
+  "status": "api_accepted_published"
 }
