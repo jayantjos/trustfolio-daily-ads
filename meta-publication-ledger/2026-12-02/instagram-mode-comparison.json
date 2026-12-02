@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 33283,
   "campaign_id": "tfauto-3eb1a5fbc6664507e5",
+  "category": "desktop-computers",
   "container_id": "17923989696530469",
+  "meta_media_id": "18117137690219893",
   "mode": "comparison",
   "network": "instagram",
-  "recorded_at": "2026-12-02T19:30:37.491898+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-02T19:30:41.929162+05:30",
+  "status": "api_accepted_published"
 }
