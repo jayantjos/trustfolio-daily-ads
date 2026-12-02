@@ -1,8 +1,12 @@
 {
+  "brand": "Philips",
+  "budget_inr": 4037,
   "campaign_id": "tfauto-35abf603f1afe1996d",
+  "category": "mixer-grinder",
   "container_id": "17923956435530469",
+  "meta_media_id": "17943351567402511",
   "mode": "brand_budget",
   "network": "instagram",
-  "recorded_at": "2026-12-02T13:39:57.324419+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-02T13:40:01.922642+05:30",
+  "status": "api_accepted_published"
 }
