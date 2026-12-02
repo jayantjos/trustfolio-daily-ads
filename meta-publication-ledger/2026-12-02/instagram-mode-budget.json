@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 11110,
   "campaign_id": "tfauto-67bce110f8bbf22f63",
+  "category": "vacuum-cleaner",
   "container_id": "17923942431530469",
+  "meta_media_id": "18461123941131235",
   "mode": "budget",
   "network": "instagram",
-  "recorded_at": "2026-12-02T10:41:28.990390+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-02T10:41:33.387552+05:30",
+  "status": "api_accepted_published"
 }
