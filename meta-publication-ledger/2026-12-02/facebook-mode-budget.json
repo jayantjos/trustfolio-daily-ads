@@ -1,8 +1,11 @@
 {
+  "brand": "",
+  "budget_inr": 11110,
   "campaign_id": "tfauto-67bce110f8bbf22f63",
+  "category": "vacuum-cleaner",
+  "meta_photo_or_post_id": "122218031660911225",
   "mode": "budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-67bce110f8bbf22f63.jpg",
-  "reserved_at": "2026-12-02T10:41:35.086535+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-02T10:41:42.416966+05:30",
+  "status": "api_accepted_published"
 }
