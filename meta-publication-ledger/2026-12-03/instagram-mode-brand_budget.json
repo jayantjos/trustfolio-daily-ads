@@ -1,8 +1,12 @@
 {
+  "brand": "Prestige",
+  "budget_inr": 4976,
   "campaign_id": "tfauto-b269d3ea05161071a9",
+  "category": "induction-cooktop",
   "container_id": "17924102601530469",
+  "meta_media_id": "17916671343563323",
   "mode": "brand_budget",
   "network": "instagram",
-  "recorded_at": "2026-12-03T15:10:58.701892+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-03T15:11:03.744028+05:30",
+  "status": "api_accepted_published"
 }
