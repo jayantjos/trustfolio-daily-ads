@@ -1,8 +1,11 @@
 {
+  "brand": "LG",
+  "budget_inr": 35471,
   "campaign_id": "tfauto-9d774abb0422ac22a6",
+  "category": "smart-tvs",
+  "meta_photo_or_post_id": "122218398572911225",
   "mode": "brand_budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-9d774abb0422ac22a6.jpg",
-  "reserved_at": "2026-12-04T22:02:25.279931+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-04T22:02:32.515801+05:30",
+  "status": "api_accepted_published"
 }
