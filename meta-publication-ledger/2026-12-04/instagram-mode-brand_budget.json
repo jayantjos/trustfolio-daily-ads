@@ -1,8 +1,12 @@
 {
+  "brand": "LG",
+  "budget_inr": 35471,
   "campaign_id": "tfauto-9d774abb0422ac22a6",
+  "category": "smart-tvs",
   "container_id": "17924272968530469",
+  "meta_media_id": "18115506884180815",
   "mode": "brand_budget",
   "network": "instagram",
-  "recorded_at": "2026-12-04T22:02:17.563444+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-04T22:02:23.900572+05:30",
+  "status": "api_accepted_published"
 }
