@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 4392,
   "campaign_id": "tfauto-c9d084999e6c14dbcf",
+  "category": "ceiling-fans",
   "container_id": "17924204616530469",
+  "meta_media_id": "18165128419499346",
   "mode": "budget",
   "network": "instagram",
-  "recorded_at": "2026-12-04T09:55:57.743443+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-04T09:56:02.044428+05:30",
+  "status": "api_accepted_published"
 }
