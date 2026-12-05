@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 12000,
   "campaign_id": "tfauto-62fbec1e3b5a3d0d7f",
+  "category": "tablets",
   "container_id": "17924379291530469",
+  "meta_media_id": "17976271407179415",
   "mode": "comparison",
   "network": "instagram",
-  "recorded_at": "2026-12-05T19:35:48.069743+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-05T19:35:55.878635+05:30",
+  "status": "api_accepted_published"
 }
