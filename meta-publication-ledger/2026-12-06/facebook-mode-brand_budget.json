@@ -1,8 +1,11 @@
 {
+  "brand": "Bajaj",
+  "budget_inr": 4024,
   "campaign_id": "tfauto-ae9fe584152e238d25",
+  "category": "ceiling-fans",
+  "meta_photo_or_post_id": "122218662386911225",
   "mode": "brand_budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-ae9fe584152e238d25.jpg",
-  "reserved_at": "2026-12-06T17:41:30.246082+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-06T17:41:38.735766+05:30",
+  "status": "api_accepted_published"
 }
