@@ -1,8 +1,11 @@
 {
+  "brand": "",
+  "budget_inr": 43369,
   "campaign_id": "tfauto-8c7b1372d473cb34a2",
+  "category": "desktop-computers",
+  "meta_photo_or_post_id": "122218654958911225",
   "mode": "budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-8c7b1372d473cb34a2.jpg",
-  "reserved_at": "2026-12-06T16:44:42.859209+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-06T16:44:50.012577+05:30",
+  "status": "api_accepted_published"
 }
