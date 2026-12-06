@@ -1,8 +1,11 @@
 {
+  "brand": "",
+  "budget_inr": 3907,
   "campaign_id": "tfauto-37a976165d0effb70c",
+  "category": "headphones-earbuds",
+  "meta_photo_or_post_id": "122218681106911225",
   "mode": "comparison",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-37a976165d0effb70c.jpg",
-  "reserved_at": "2026-12-06T19:45:44.242072+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-06T19:45:51.771324+05:30",
+  "status": "api_accepted_published"
 }
