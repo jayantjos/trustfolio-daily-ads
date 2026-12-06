@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 3907,
   "campaign_id": "tfauto-37a976165d0effb70c",
+  "category": "headphones-earbuds",
   "container_id": "17924518884530469",
+  "meta_media_id": "17997976131108049",
   "mode": "comparison",
   "network": "instagram",
-  "recorded_at": "2026-12-06T19:45:36.479798+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-06T19:45:42.392475+05:30",
+  "status": "api_accepted_published"
 }
