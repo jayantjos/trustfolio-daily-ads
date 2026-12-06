@@ -1,8 +1,12 @@
 {
+  "brand": "Bajaj",
+  "budget_inr": 4024,
   "campaign_id": "tfauto-ae9fe584152e238d25",
+  "category": "ceiling-fans",
   "container_id": "17924502777530469",
+  "meta_media_id": "18136048765743976",
   "mode": "brand_budget",
   "network": "instagram",
-  "recorded_at": "2026-12-06T17:41:22.524254+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-06T17:41:28.031847+05:30",
+  "status": "api_accepted_published"
 }
