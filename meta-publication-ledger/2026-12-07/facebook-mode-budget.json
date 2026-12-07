@@ -1,8 +1,11 @@
 {
+  "brand": "",
+  "budget_inr": 19157,
   "campaign_id": "tfauto-f31a3360fb9a55f92c",
+  "category": "smart-phones",
+  "meta_photo_or_post_id": "122218813190911225",
   "mode": "budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-f31a3360fb9a55f92c.jpg",
-  "reserved_at": "2026-12-07T17:56:20.624266+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-07T17:56:28.602232+05:30",
+  "status": "api_accepted_published"
 }
