@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 19157,
   "campaign_id": "tfauto-f31a3360fb9a55f92c",
+  "category": "smart-phones",
   "container_id": "17924641353530469",
+  "meta_media_id": "18173666791462646",
   "mode": "budget",
   "network": "instagram",
-  "recorded_at": "2026-12-07T17:56:13.430952+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-07T17:56:18.838109+05:30",
+  "status": "api_accepted_published"
 }
