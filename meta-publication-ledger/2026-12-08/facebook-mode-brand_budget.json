@@ -1,8 +1,11 @@
 {
+  "brand": "AGARO",
+  "budget_inr": 9600,
   "campaign_id": "tfauto-fcbf9589866f0f0c26",
+  "category": "vacuum-cleaner",
+  "meta_photo_or_post_id": "122218982354911225",
   "mode": "brand_budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-fcbf9589866f0f0c26.jpg",
-  "reserved_at": "2026-12-08T20:05:08.684911+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-08T20:05:15.589832+05:30",
+  "status": "api_accepted_published"
 }
