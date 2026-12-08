@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 64041,
   "campaign_id": "tfauto-688653445af797c206",
+  "category": "laptops",
   "container_id": "17924778408530469",
+  "meta_media_id": "18143958637728286",
   "mode": "comparison",
   "network": "instagram",
-  "recorded_at": "2026-12-08T19:22:18.617273+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-08T19:22:24.980450+05:30",
+  "status": "api_accepted_published"
 }
