@@ -1,8 +1,12 @@
 {
+  "brand": "AGARO",
+  "budget_inr": 9600,
   "campaign_id": "tfauto-fcbf9589866f0f0c26",
+  "category": "vacuum-cleaner",
   "container_id": "17924783310530469",
+  "meta_media_id": "18082573265572632",
   "mode": "brand_budget",
   "network": "instagram",
-  "recorded_at": "2026-12-08T20:05:01.488434+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-08T20:05:06.802777+05:30",
+  "status": "api_accepted_published"
 }
