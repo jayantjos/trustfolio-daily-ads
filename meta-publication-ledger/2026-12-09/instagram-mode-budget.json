@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 4102,
   "campaign_id": "tfauto-41aecc6baedb3ce1ff",
+  "category": "smartwatches",
   "container_id": "17924917710530469",
+  "meta_media_id": "18212822554369790",
   "mode": "budget",
   "network": "instagram",
-  "recorded_at": "2026-12-09T21:17:19.350851+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-09T21:17:24.719182+05:30",
+  "status": "api_accepted_published"
 }
