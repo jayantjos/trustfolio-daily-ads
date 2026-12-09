@@ -1,8 +1,11 @@
 {
+  "brand": "Prestige",
+  "budget_inr": 2493,
   "campaign_id": "tfauto-eed9e8510e43fc6a2e",
+  "category": "induction-cooktop",
+  "meta_photo_or_post_id": "122219142632911225",
   "mode": "brand_budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-eed9e8510e43fc6a2e.jpg",
-  "reserved_at": "2026-12-09T22:29:25.614950+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-09T22:29:34.729875+05:30",
+  "status": "api_accepted_published"
 }
