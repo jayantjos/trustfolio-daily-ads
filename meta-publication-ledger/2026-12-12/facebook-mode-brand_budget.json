@@ -1,8 +1,11 @@
 {
+  "brand": "Crompton",
+  "budget_inr": 2000,
   "campaign_id": "tfauto-bdc3147b3cc9203657",
+  "category": "ceiling-fans",
+  "meta_photo_or_post_id": "122219505776911225",
   "mode": "brand_budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-bdc3147b3cc9203657.jpg",
-  "reserved_at": "2026-12-12T13:53:03.844891+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-12T13:53:11.576122+05:30",
+  "status": "api_accepted_published"
 }
