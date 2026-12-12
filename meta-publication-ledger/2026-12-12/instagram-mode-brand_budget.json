@@ -1,8 +1,12 @@
 {
+  "brand": "Crompton",
+  "budget_inr": 2000,
   "campaign_id": "tfauto-bdc3147b3cc9203657",
+  "category": "ceiling-fans",
   "container_id": "17925319464530469",
+  "meta_media_id": "18129644447297446",
   "mode": "brand_budget",
   "network": "instagram",
-  "recorded_at": "2026-12-12T13:52:56.735702+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-12T13:53:02.021327+05:30",
+  "status": "api_accepted_published"
 }
