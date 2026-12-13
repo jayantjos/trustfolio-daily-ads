@@ -1,8 +1,8 @@
 {
   "campaign_id": "tfauto-c8f07fadb77854d346",
+  "container_id": "17925534330530469",
   "mode": "comparison",
   "network": "instagram",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-c8f07fadb77854d346.jpg",
-  "reserved_at": "2026-12-13T22:23:32.675741+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-13T22:23:34.106352+05:30",
+  "status": "container_created"
 }
