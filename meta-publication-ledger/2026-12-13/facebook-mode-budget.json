@@ -1,8 +1,11 @@
 {
+  "brand": "",
+  "budget_inr": 9886,
   "campaign_id": "tfauto-13dd6eac177f552086",
+  "category": "drones",
+  "meta_photo_or_post_id": "122219634200911225",
   "mode": "budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-13dd6eac177f552086.jpg",
-  "reserved_at": "2026-12-13T10:53:06.876466+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-13T10:53:15.775845+05:30",
+  "status": "api_accepted_published"
 }
