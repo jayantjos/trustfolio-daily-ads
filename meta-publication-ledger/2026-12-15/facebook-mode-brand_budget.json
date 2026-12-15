@@ -1,8 +1,11 @@
 {
+  "brand": "boAt",
+  "budget_inr": 3000,
   "campaign_id": "tfauto-673665bada9b8dc12c",
+  "category": "smartwatches",
+  "meta_photo_or_post_id": "122219929688911225",
   "mode": "brand_budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-673665bada9b8dc12c.jpg",
-  "reserved_at": "2026-12-15T16:28:59.130136+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-15T16:29:07.849373+05:30",
+  "status": "api_accepted_published"
 }
