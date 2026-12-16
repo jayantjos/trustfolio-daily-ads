@@ -1,8 +1,12 @@
 {
+  "brand": "JBL",
+  "budget_inr": 3000,
   "campaign_id": "tfauto-930f6a48943a490a9e",
+  "category": "headphones-earbuds",
   "container_id": "17925931707530469",
+  "meta_media_id": "17905949679609776",
   "mode": "brand_budget",
   "network": "instagram",
-  "recorded_at": "2026-12-16T13:40:45.752139+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-16T13:40:50.619158+05:30",
+  "status": "api_accepted_published"
 }
