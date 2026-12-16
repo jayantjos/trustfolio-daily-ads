@@ -1,8 +1,11 @@
 {
+  "brand": "JBL",
+  "budget_inr": 3000,
   "campaign_id": "tfauto-930f6a48943a490a9e",
+  "category": "headphones-earbuds",
+  "meta_photo_or_post_id": "122220055382911225",
   "mode": "brand_budget",
   "network": "facebook",
-  "public_media_url": "https://media.trustfolio.in/trustfolio-auto/tfauto-930f6a48943a490a9e.jpg",
-  "reserved_at": "2026-12-16T13:40:52.191957+05:30",
-  "status": "reserved"
+  "recorded_at": "2026-12-16T13:41:00.927227+05:30",
+  "status": "api_accepted_published"
 }
