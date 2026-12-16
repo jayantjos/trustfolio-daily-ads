@@ -1,8 +1,12 @@
 {
+  "brand": "",
+  "budget_inr": 2000,
   "campaign_id": "tfauto-45b0061133d6b5dbb5",
+  "category": "mixer-grinder",
   "container_id": "17925908250530469",
+  "meta_media_id": "17879971779638338",
   "mode": "budget",
   "network": "instagram",
-  "recorded_at": "2026-12-16T08:50:00.415801+05:30",
-  "status": "container_created"
+  "recorded_at": "2026-12-16T08:50:05.911275+05:30",
+  "status": "api_accepted_published"
 }
